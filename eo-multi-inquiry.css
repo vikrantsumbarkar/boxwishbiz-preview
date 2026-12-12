@@ -10,3 +10,5 @@
 .eo-inquiry-clear{min-height:42px;padding:8px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--navy);font:inherit;font-size:12px;font-weight:700;cursor:pointer}
 .eo-inquiry-bar .btn:disabled{opacity:.55;cursor:wait}
 @media(max-width:620px){.eo-inquiry-bar{right:10px;bottom:10px;left:10px;align-items:stretch;flex-direction:column;gap:10px;padding:12px;border-radius:14px}.eo-inquiry-actions{display:grid;grid-template-columns:auto 1fr}.eo-inquiry-actions .btn{width:100%;padding:10px 12px;font-size:12px}.eo-inquiry-status span{font-size:11px}}
+
+@media(max-width:620px){.eo-inquiry-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.eo-inquiry-actions .eo-inquiry-clear{grid-column:1/-1;grid-row:2}.eo-inquiry-actions .btn{min-width:0;white-space:normal;line-height:1.2}.eo-inquiry-actions #eo-inquiry-send,.eo-inquiry-actions #eo-inquiry-share{min-height:44px;padding:9px 10px;font-size:11px}}
