@@ -57,7 +57,7 @@
       return;
     }
 
-    help.textContent = "Use WhatsApp text + links to message Boxwish Biz directly. For attachments, use Attach photos and choose WhatsApp, then Boxwish Biz.";
+    help.textContent = "Use WhatsApp text + links to message Boxwish Biz directly. To send photos, tap Share photos via WhatsApp, then choose WhatsApp and Boxwish Biz from the share menu.";
     const results = await Promise.allSettled(products.map(product => loadImage(product.image)));
     if (version !== updateVersion) return;
 
